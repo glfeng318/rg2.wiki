@@ -56,10 +56,6 @@ g2plot(mpg,'scatter', opt)
 
 **plot with g2() function and functions with `g2_` prefix**
 ```
-opt = g2_opt_from_json('{"xField":"displ","yField":"hwy","colorField": "class", "shape":"circle","legend":{"position":"right"}}')
-g2plot(mpg,'scatter', opt)
-
-# g2 with options that made by plot function with prefix 'g2_' and g2_opt()
 g2_scatter(mpg, 'displ', 'hwy') |> 
   g2_opt(
     legend=list(position='right'),
