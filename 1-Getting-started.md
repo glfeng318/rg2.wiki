@@ -22,7 +22,8 @@ opt = list(
 ```
 2. build opt from json with `jsonlite::fromJSON()` function
 ```
-opt = g2_opt_from_json('{"xField":"displ","yField":"hwy","colorField": "class", "shape":"circle","legend":{"position":"right"}}')
+opt = g2_opt_from_json('{"xField":"displ","yField":"hwy","colorField": "class",
+                         "shape":"circle","legend":{"position":"right"}}')
 ```
 3. build opt with `g2_opt()` function
 ```
