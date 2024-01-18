@@ -1,5 +1,5 @@
 
-### why legend option not work as expect?
+# why legend option not work as expect?
 ```
 g2_scatter(iris, 'Sepal.Length', 'Sepal.Width') |>
     g2_opt(
