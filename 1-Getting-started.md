@@ -30,7 +30,7 @@ opt = g2_opt_from_json('{"xField":"displ","yField":"hwy","colorField": "class",
 opt = g2_scatter(mpg, 'displ', 'hwy') |> 
   g2_opt(
     legend=list(position='right'),
-    color='class'
+    color='class',
     shape='circle'
   )
 ```
@@ -60,7 +60,7 @@ g2plot(mpg,'scatter', opt)
 g2_scatter(mpg, 'displ', 'hwy') |> 
   g2_opt(
     legend=list(position='right'),
-    color='class'
+    color='class',
     shape='circle'
   ) |> 
   g2()
