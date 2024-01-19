@@ -45,5 +45,23 @@ g2_liquid(0.618) |> g2_opt(pattern=list(type='line')) |> g2()
 g2_liquid(0.618) |> g2_opt(pattern=list(type='dot')) |> g2()
 
 g2_liquid(0.618) |> g2_opt(pattern=list(type='square')) |> g2()
-
 ```
+
+# g2_tiny_xxx series
+g2_tiny_column, g2_tiny_area and g2_tiny_line have the same opt
+```
+g2_tiny_column(abs(rnorm(100))) |> g2(height = 50)
+
+# pattern
+g2_tiny_column(abs(rnorm(10))) |> g2_opt(pattern=list(type='dot')) |> g2(height = 50)
+
+g2_tiny_column(abs(rnorm(10))) |> g2_opt(pattern=list(type='line')) |> g2(height = 50)
+
+g2_tiny_column(abs(rnorm(10))) |> g2_opt(pattern=list(type='square')) |> g2(height = 50)
+
+# annotations
+g2_tiny_column(abs(rnorm(50))) |>
+  g2_opt(annotations=list(list(type='line',start=c('min','mean'),end=c('max','mean')))) |>
+  g2(height = 50)
+```
+
