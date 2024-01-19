@@ -47,8 +47,8 @@ g2_liquid(0.618) |> g2_opt(pattern=list(type='dot')) |> g2()
 g2_liquid(0.618) |> g2_opt(pattern=list(type='square')) |> g2()
 ```
 
-# g2_tiny_xxx series
-g2_tiny_column, g2_tiny_area and g2_tiny_line have the same opt
+# g2_tiny_xxx
+g2_tiny_column, g2_tiny_area and g2_tiny_line have similar opt
 ```
 g2_tiny_column(abs(rnorm(100))) |> g2(height = 50)
 
