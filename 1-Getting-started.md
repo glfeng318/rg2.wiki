@@ -20,6 +20,9 @@ opt = g2_scatter(mpg, 'displ', 'hwy') |>
     shape='circle'
   )
 ```
+✨✨✨ 
+- `g2_xxx()` build the basic mapping options
+- `g2_opt()` build options in free style
 
 # usage
 
