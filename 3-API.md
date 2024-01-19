@@ -2,12 +2,13 @@
 
 [G2Plot options](https://g2plot.antv.antgroup.com/en/api/plots/liquid)
 
-## basic usage
+**basic usage**
 ```
 g2_liquid(0.618) |> g2()
 ```
 
-## shape
+**shape**
+
 There are five built-in shapes for liquid plot: `circle` `diamond` `triangle` `pin` `rect`. It aslo supports custom shape if shape is a js callback function to build path.
 ```
 g2_liquid(0.618) |> g2_opt(shape='diamond') |>  g2()
@@ -33,7 +34,7 @@ g2_liquid(0.618) |>
   g2()
 ```
 
-## :sparkles: pattern
+**:sparkles: pattern**
 
 Set the pattern style of the geometries.
 `dot`, `line`, `square`
