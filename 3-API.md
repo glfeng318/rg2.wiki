@@ -1,3 +1,18 @@
+# g2_histogram
+
+g2_histogram(data, binField, StackField=NULL)
+
+Common configuration options include: 
+- `binNumber` Set the box width of the histogram. BinWidth affects how many boxes the histogram is divided into. Cannot be used with BinNumber.
+- `binWidth` Set the number of histogram boxes. BinNumber affects the width of each column after histogram boxes.
+
+```
+data = data.frame(v=rnorm(1000))
+g2_histogram(data, binField = 'v') |> g2()
+g2_histogram(data, binField = 'v') |> g2_opt(binWidth=0.1) |> g2()
+g2_histogram(data, binField = 'v') |> g2_opt(binNumber=100) |> g2()
+```
+
 # g2_liquid
 
 [G2Plot options](https://g2plot.antv.antgroup.com/en/api/plots/liquid)
@@ -64,4 +79,3 @@ g2_tiny_column(abs(rnorm(50))) |>
   g2_opt(annotations=list(list(type='line',start=c('min','mean'),end=c('max','mean')))) |>
   g2(height = 50)
 ```
-
